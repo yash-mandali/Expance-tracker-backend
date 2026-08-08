@@ -1,0 +1,6 @@
+@Expance_tracker_HostAddress = http://localhost:5207
+
+GET {{Expance_tracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
